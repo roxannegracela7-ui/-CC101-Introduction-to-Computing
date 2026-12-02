@@ -22,6 +22,9 @@ This repository contains my laboratory outputs and documentation for *CC 101 Int
 4. [Activity 4 - Base Conversion Laboratory](/activity4/)
 5. [Activity 5 - Know your Networks](/activity5/)
 6. [Activity 6 - Problem to Readme](/activity6/)
+7. [Activity 7 - Programming foundations](/activity7/)
+8. [Activity 8 - Database providers](/activity8/)
+9. [Activity 9 - Ethics cases](/activity9/)
 
 ---
 *Last updated: 2026-10-17*
